@@ -1,0 +1,12 @@
+# Spring Boot Quartz configuration
+spring:
+  quartz:
+    auto-startup: true         # Start scheduler on application boot
+    startup-delay: 0           # No delay before starting scheduler
+    job-store-type: memory     # Use RAMJobStore for demo purposes
+    properties:
+      org.quartz.threadPool.threadCount: 10
+
+logging:
+  level:
+    org.quartz: INFO
